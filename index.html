@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#dcecf9">
+<meta name="description" content="Выберите удобный мессенджер, чтобы связаться со мной.">
+<title>Мои контакты</title>
+<style>
+:root{color-scheme:light;--text:#202e45;--muted:#69778e}
+*{box-sizing:border-box}
+html{min-height:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px 16px;font-family:Arial,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(ellipse at 0% 0%,#e6d9f7 0,transparent 58%),radial-gradient(ellipse at 90% 15%,#dce4fb 0,transparent 60%),linear-gradient(145deg,#e1f3fc,#bce5f6);}
+main{width:100%;max-width:400px;padding:30px 23px;border-radius:26px;background:#f9fbfd;box-shadow:0 24px 55px rgba(37,76,108,.16)}
+header{text-align:center;padding:0 0 25px}.avatar{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 17px;border-radius:50%;background:linear-gradient(145deg,#369bd3,#3672c3);color:white;box-shadow:0 8px 22px #327cc02c}.avatar svg{width:33px;height:33px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.14em;color:#72829a;text-transform:uppercase;margin:0 0 9px}h1{font-size:30px;line-height:1.15;letter-spacing:-.7px;margin:0 0 10px}header p:last-child{font-size:15px;line-height:1.5;color:var(--muted);max-width:300px;margin:auto}
+.links{display:grid;gap:18px}.link{display:flex;align-items:center;justify-content:center;gap:9px;min-height:62px;padding:15px 12px;border-radius:14px;background:var(--gradient);color:#fff;text-decoration:none;box-shadow:0 6px 13px #163b5721;transition:transform .18s,box-shadow .18s,filter .18s;-webkit-tap-highlight-color:transparent}.link:hover{transform:translateY(-2px);filter:brightness(1.055);box-shadow:0 9px 18px #163b572b}.link:active{transform:scale(.98)}.link:focus-visible{outline:3px solid #263d75;outline-offset:4px}.icon{display:grid;place-items:center;width:25px;height:25px;flex:0 0 25px;color:#fff}.icon svg{width:25px;height:25px;display:block}.info strong{display:block;font-size:18px;line-height:1.3;font-weight:700;text-align:center}.info span,.arrow{display:none}.tg{--gradient:linear-gradient(110deg,#199cca,#1274b7)}.vk{--gradient:linear-gradient(110deg,#397bd8,#174d9d)}.wa{--gradient:linear-gradient(110deg,#2bb78e,#128361)}.max{--gradient:linear-gradient(110deg,#3679eb,#7041d2)}
+footer{margin-top:24px;text-align:center;font-size:12px;line-height:1.5;color:var(--muted)}footer svg{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:5px}
+@media(max-width:350px){main{padding:26px 16px}.info strong{font-size:16px}.links{gap:14px}h1{font-size:27px}}
+@media(prefers-reduced-motion:reduce){.link{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<nav class="links" aria-label="Способы связи">
+<a class="link tg" href="https://t.me/ar_kd7" aria-label="Написать в Telegram">
+<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.8 3.8 2.7 11.2c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.7c.2.6.1.8.8.8.5 0 .7-.2.9-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l3.2-15.5c.3-1.4-.5-2-1.6-1.5ZM8.1 14l11-6.9c.5-.3.9-.1.5.3l-9.1 8.3-.4 3.7-2-5.4Z"/></svg></span>
+<span class="info"><strong>Telegram</strong></span>
+</a>
+<a class="link vk" href="https://vk.ru/id610847672" aria-label="Открыть профиль ВКонтакте">
+<span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.8 24.7C8.5 24.7 3.7 19 3.5 9.5h4.2c.2 7 3.3 10 5.7 10.6V9.5h4v6c2.4-.3 5-3 5.8-6h4c-.6 3.7-3.3 6.4-5.3 7.6 2 1 5.1 3.4 6.4 7.6H24c-1-2.9-3.4-5.2-6.6-5.5v5.5h-.6Z"/></svg></span>
+<span class="info"><strong>ВКонтакте</strong></span>
+</a>
+<a class="link wa" href="https://wa.me/qr/YKMS25UTFRFLH1" aria-label="Написать в WhatsApp">
+<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 17a9.5 9.5 0 1 0-17.3-5c0 1.8.5 3.4 1.3 4.8L3 22l5.4-1.5A9.5 9.5 0 0 0 20.7 17Z"/><path fill="currentColor" stroke="none" d="M8.2 6.8c.3-.2.8-.1 1 .3l1.2 2.5c.1.3 0 .6-.2.9l-.8.9c.7 1.7 2 3 3.8 3.8l1-1c.2-.2.5-.3.8-.1l2.5 1.1c.3.2.4.5.4.9-.1 1.3-1.2 2-2.4 2-3.7-.3-7.8-4.1-9-7.5-.5-1.6.3-3.2 1.7-3.8Z"/></svg></span>
+<span class="info"><strong>WhatsApp</strong></span>
+</a>
+<a class="link max" href="https://max.ru/u/f9LHodD0cOIeAHw22jGVEpIVWmFXegiu-3c4TKIs8NIJtPn6TsNoZQYSvB0" aria-label="Открыть контакт в MAX">
+<span class="icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.7 3 3 8.4 3 15.9c0 2.7.7 5.2 1.7 7.3L4 28.1c-.1.7.6 1.2 1.2.8l5-3.1a13 13 0 0 0 5.8 1.3c7.3 0 13-5.4 13-12.1S23.3 3 16 3Zm0 6a7 7 0 0 1 7 7c0 3.8-3 6.5-7 6.5-1.2 0-2.5-.3-3.6-.9l-3.5 1.8.5-3.8A7 7 0 0 1 16 9Z"/></svg></span>
+<span class="info"><strong>MAX</strong></span>
+</a>
+</nav>
+</main>
+</body>
+</html>
